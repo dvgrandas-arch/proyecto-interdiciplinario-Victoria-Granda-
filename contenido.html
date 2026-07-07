@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido - GRANDA SALGADO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>Contenido del tema</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#investigacion">Investigación</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#fuentes-contenido">Fuentes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>La relación entre la fatiga muscular y la fuerza en los atletas durante el ejercicio</h2>
+      <p>
+        La fatiga muscular es un proceso que ocurre cuando los músculos disminuyen su capacidad
+        para generar fuerza debido al esfuerzo físico prolongado o intenso. Este fenómeno está
+        relacionado con el consumo de energía, la acumulación de sustancias producidas durante el
+        ejercicio y los cambios que experimentan las fibras musculares.
+      </p>
+      <button onclick="volverInicio()">Volver a la página principal</button>
+    </section>
+
+    <section id="investigacion">
+      <h2>Investigación del tema</h2>
+      <p>
+        Durante la actividad física, los músculos utilizan ATP como principal fuente de energía
+        para producir movimiento. A medida que el ejercicio continúa, las reservas energéticas
+        disminuyen y se acumulan productos del metabolismo, como los iones de hidrógeno y el
+        lactato. Esto reduce la capacidad del músculo para contraerse con la misma intensidad,
+        provocando una disminución de la fuerza. Desde la Física, esta pérdida de fuerza afecta el
+        trabajo y la potencia que el atleta puede desarrollar. Comprender este proceso permite
+        mejorar el entrenamiento, prevenir lesiones y optimizar el rendimiento deportivo.
+      </p>
+
+      <div class="science-image">
+        <h3>Imagen del tema</h3>
+        <img src="fatiga-muscular.png" class="image-20" alt="Fatiga muscular durante el ejercicio">
+        <p><strong>Punto adicional:</strong> representación de la fatiga muscular durante la actividad física.</p>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas generales del contenido</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Pregunta 1</h3>
+          <p><strong>¿Qué es la fatiga muscular y cuáles son sus principales características?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta1')">Mostrar respuesta</button>
+          <div id="respuesta1" class="answer">
+            La fatiga muscular es la disminución temporal de la capacidad del músculo para generar fuerza después de realizar un esfuerzo físico. Se caracteriza por la pérdida de rendimiento, sensación de cansancio, menor velocidad de movimiento y reducción de la fuerza muscular.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 2</h3>
+          <p><strong>¿Por qué es importante estudiar la fatiga muscular en los atletas?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta2')">Mostrar respuesta</button>
+          <div id="respuesta2" class="answer">
+            Es importante porque ayuda a comprender cómo responde el cuerpo durante el ejercicio, permite diseñar mejores entrenamientos, prevenir lesiones y mejorar el rendimiento deportivo mediante una adecuada recuperación y alimentación.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 3</h3>
+          <p><strong>¿Cómo se relaciona la fatiga muscular con la Física y la Química?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta3')">Mostrar respuesta</button>
+          <div id="respuesta3" class="answer">
+            En Química, la fatiga muscular se relaciona con el consumo de ATP y los procesos metabólicos que producen energía para la contracción muscular. En Física, se relaciona con la fuerza que ejercen los músculos, el trabajo realizado y la potencia desarrollada durante el movimiento.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fuentes-contenido">
+      <h2>Fuentes consultadas para contenido.html</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tema consultado</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Enlace</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fatiga muscular y rendimiento deportivo</td>
+            <td>MedlinePlus</td>
+            <td>s.f.</td>
+            <td><a href="https://medlineplus.gov/spanish/" target="_blank">Ver fuente</a></td>
+          </tr>
+          <tr>
+            <td>Fisiología del ejercicio</td>
+            <td>Manual MSD</td>
+            <td>s.f.</td>
+            <td><a href="https://www.msdmanuals.com/es" target="_blank">Ver fuente</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | Página de contenido</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
